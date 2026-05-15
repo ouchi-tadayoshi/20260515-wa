@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>演習：プロフィールカード</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <div class="card">
+        <h1>{{ name }}</h1>
+        <p>{{ course }}</p>
+        <p>身長：{{ height }}</p>
+        <p>趣味：{{ hobby }}</p>
+        <p>好きな食べ物：{{ food }}</p>
+        <p>長所：{{ good }}</p>
+        <p>短所：{{ bad }}</p>
+        <p>{{ message1 }}</p>
+        <p>{{ message2 }}</p>
+        <p>{{ message3 }}</p>
+    </div>
+  </div>
+  
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
